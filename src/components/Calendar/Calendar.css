@@ -1,0 +1,499 @@
+/* 日历头部样式 */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #e9ecef;
+  margin-bottom: 20px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.nav-btn {
+  padding: 8px;
+  min-width: auto;
+}
+
+.header-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.view-switcher {
+  display: flex;
+  gap: 4px;
+}
+
+.view-btn {
+  padding: 8px 12px;
+  min-width: auto;
+}
+
+/* 月视图样式 */
+.month-view {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.weekday {
+  padding: 12px;
+  text-align: center;
+  font-weight: 600;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.month-cell {
+  min-height: 120px;
+  padding: 8px;
+  border-right: 1px solid #e9ecef;
+  border-bottom: 1px solid #e9ecef;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  position: relative;
+}
+
+.month-cell:hover {
+  background-color: #f8f9fa;
+}
+
+.month-cell.other-month {
+  color: #adb5bd;
+  background-color: #f8f9fa;
+}
+
+.month-cell.today {
+  background-color: #e3f2fd;
+}
+
+.month-cell.selected {
+  background-color: #bbdefb;
+}
+
+.date-number {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.lunar-info {
+  font-size: 11px;
+  color: #6c757d;
+  margin-bottom: 4px;
+}
+
+.events-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.event-item {
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 11px;
+  color: white;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.event-item:hover {
+  opacity: 0.8;
+}
+
+.more-events {
+  font-size: 11px;
+  color: #6c757d;
+  text-align: center;
+  padding: 2px;
+}
+
+/* 周视图样式 */
+.week-view {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.week-header {
+  display: grid;
+  grid-template-columns: 80px repeat(7, 1fr);
+  border-bottom: 1px solid #e9ecef;
+  background-color: #f8f9fa;
+}
+
+.time-column-header {
+  padding: 12px 8px;
+  border-right: 1px solid #e9ecef;
+  font-weight: 600;
+  font-size: 12px;
+  color: #6c757d;
+  text-align: center;
+}
+
+.week-day-header {
+  padding: 12px 8px;
+  text-align: center;
+  border-right: 1px solid #e9ecef;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.week-day-header:hover {
+  background-color: #e9ecef;
+}
+
+.week-day-header.today {
+  background-color: #e3f2fd;
+}
+
+.week-day-header.selected {
+  background-color: #bbdefb;
+}
+
+.day-name {
+  font-size: 12px;
+  color: #6c757d;
+  margin-bottom: 2px;
+}
+
+.day-number {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.all-day-events {
+  display: grid;
+  grid-template-columns: 80px repeat(7, 1fr);
+  border-bottom: 1px solid #e9ecef;
+  min-height: 40px;
+}
+
+.all-day-cell {
+  padding: 4px;
+  border-right: 1px solid #e9ecef;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.all-day-event {
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 12px;
+  color: white;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.week-grid {
+  display: grid;
+  grid-template-columns: 80px repeat(7, 1fr);
+  position: relative;
+}
+
+.time-column {
+  border-right: 1px solid #e9ecef;
+}
+
+.time-slot {
+  height: 60px;
+  padding: 4px 8px;
+  border-bottom: 1px solid #f1f3f4;
+  display: flex;
+  align-items: flex-start;
+}
+
+.time-label {
+  font-size: 11px;
+  color: #6c757d;
+}
+
+.day-column {
+  position: relative;
+  border-right: 1px solid #e9ecef;
+}
+
+.hour-slot {
+  height: 60px;
+  border-bottom: 1px solid #f1f3f4;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.hour-slot:hover {
+  background-color: #f8f9fa;
+}
+
+.week-event {
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  border-radius: 4px;
+  padding: 4px 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.week-event:hover {
+  opacity: 0.9;
+  z-index: 2;
+}
+
+.week-event .event-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.week-event .event-time {
+  font-size: 10px;
+  opacity: 0.9;
+}
+
+/* 日视图样式 */
+.day-view {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.day-header {
+  padding: 20px;
+  border-bottom: 1px solid #e9ecef;
+  background-color: #f8f9fa;
+}
+
+.day-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.day-info .lunar-info {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.festival {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.solar-term {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.all-day-section {
+  border-bottom: 1px solid #e9ecef;
+}
+
+.section-header {
+  padding: 12px 20px;
+  background-color: #f8f9fa;
+  font-weight: 600;
+  font-size: 14px;
+  color: #6c757d;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.all-day-events {
+  padding: 12px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.all-day-event {
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.all-day-event:hover {
+  opacity: 0.9;
+}
+
+.event-location {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.day-grid {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+}
+
+.day-grid .time-column {
+  border-right: 1px solid #e9ecef;
+}
+
+.day-grid .time-slot {
+  height: 80px;
+  padding: 8px;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.events-column {
+  position: relative;
+}
+
+.events-column .hour-slot {
+  height: 80px;
+  border-bottom: 1px solid #f1f3f4;
+  cursor: pointer;
+  position: relative;
+}
+
+.hour-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #f1f3f4;
+}
+
+.day-event {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: white;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.day-event:hover {
+  opacity: 0.9;
+  z-index: 2;
+}
+
+.event-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.day-event .event-time {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.day-event .event-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.day-event .event-location {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.day-event .event-description {
+  font-size: 11px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .calendar-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  
+  .header-left {
+    justify-content: space-between;
+  }
+  
+  .header-right {
+    justify-content: center;
+  }
+  
+  .month-cell {
+    min-height: 80px;
+    padding: 4px;
+  }
+  
+  .date-number {
+    font-size: 14px;
+  }
+  
+  .event-item {
+    font-size: 10px;
+    padding: 1px 4px;
+  }
+  
+  .week-header,
+  .all-day-events,
+  .week-grid {
+    grid-template-columns: 60px repeat(7, 1fr);
+  }
+  
+  .time-column-header {
+    padding: 8px 4px;
+    font-size: 10px;
+  }
+  
+  .week-day-header {
+    padding: 8px 4px;
+  }
+  
+  .day-number {
+    font-size: 16px;
+  }
+  
+  .day-grid {
+    grid-template-columns: 60px 1fr;
+  }
+}

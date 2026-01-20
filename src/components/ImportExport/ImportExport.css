@@ -1,0 +1,218 @@
+.import-export-panel {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.import-export-panel h3 {
+  margin: 0 0 24px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.export-section,
+.import-section {
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.export-section:last-child,
+.import-section:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.export-section h4,
+.import-section h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #495057;
+}
+
+/* 格式选择器 */
+.format-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.format-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.format-option:hover {
+  border-color: #007bff;
+  background-color: #f8f9fa;
+}
+
+.format-option input[type="radio"] {
+  margin: 2px 0 0 0;
+}
+
+.format-option input[type="radio"]:checked + * + span {
+  color: #007bff;
+  font-weight: 600;
+}
+
+.format-option input[type="radio"]:checked ~ * {
+  color: #007bff;
+}
+
+.format-option svg {
+  margin-top: 2px;
+  color: #6c757d;
+  flex-shrink: 0;
+}
+
+.format-option span {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.format-option small {
+  display: block;
+  color: #6c757d;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+/* 按钮样式 */
+.export-btn,
+.import-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.export-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* 导入信息 */
+.import-info {
+  margin-bottom: 20px;
+  padding: 16px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  border-left: 4px solid #17a2b8;
+}
+
+.import-info p {
+  margin: 0 0 8px 0;
+  font-weight: 500;
+  color: #495057;
+}
+
+.import-info ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.import-info li {
+  margin-bottom: 4px;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+.import-info strong {
+  color: #495057;
+}
+
+/* 导入状态 */
+.import-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.import-status.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.import-status.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* 使用说明 */
+.usage-tips {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 6px;
+  border-left: 4px solid #28a745;
+}
+
+.usage-tips h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #495057;
+}
+
+.usage-tips ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.usage-tips li {
+  margin-bottom: 8px;
+  color: #6c757d;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .import-export-panel {
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .format-selector {
+    gap: 8px;
+  }
+  
+  .format-option {
+    padding: 12px;
+    gap: 8px;
+  }
+  
+  .export-section,
+  .import-section {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+  }
+  
+  .usage-tips {
+    padding: 16px;
+  }
+}
