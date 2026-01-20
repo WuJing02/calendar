@@ -1,5 +1,5 @@
 import React from 'react';
-import { Settings as SettingsIcon, Calendar, Clock, Bell } from 'lucide-react';
+import { Settings as SettingsIcon, Calendar, Bell } from 'lucide-react';
 import { CalendarConfig, ReminderSettings } from '../../types';
 import './Settings.css';
 

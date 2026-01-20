@@ -70,7 +70,7 @@ function App() {
     }
   }, [reminderSettings]);
 
-  const handleEventClick = (event: CalendarEvent) => {
+  const handleEventClick = (_event: CalendarEvent) => {
     // 处理事件点击逻辑
   };
 

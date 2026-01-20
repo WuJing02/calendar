@@ -15,7 +15,7 @@ interface CalendarProps {
   showLunar?: boolean;
 }
 
-export const Calendar: React.FC<CalendarProps> = ({ showLunar = false }) => {
+export const Calendar: React.FC<CalendarProps> = () => {
   const [currentDate, setCurrentDate] = useState(new Date());
   const [viewType, setViewType] = useState<ViewType>('month');
   const [selectedDate, setSelectedDate] = useState<Date>();
@@ -25,7 +25,6 @@ export const Calendar: React.FC<CalendarProps> = ({ showLunar = false }) => {
   const [selectedEvent, setSelectedEvent] = useState<CalendarEvent>();
 
   const { 
-    events, 
     addEvent, 
     updateEvent, 
     deleteEvent, 

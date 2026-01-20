@@ -21,7 +21,6 @@ export const ImportExport: React.FC<ImportExportProps> = ({
   const [exportFormat, setExportFormat] = useState<ExportFormat>('ical');
   const [importStatus, setImportStatus] = useState<ImportStatus>('idle');
   const [importMessage, setImportMessage] = useState('');
-  const [importedCount, setImportedCount] = useState(0);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   // 导出事件
@@ -97,7 +96,6 @@ export const ImportExport: React.FC<ImportExportProps> = ({
       }
 
       onImport(importedEvents);
-      setImportedCount(importedEvents.length);
       setImportStatus('success');
       setImportMessage(`成功导入 ${importedEvents.length} 个事件`);
 
@@ -105,7 +103,6 @@ export const ImportExport: React.FC<ImportExportProps> = ({
       setTimeout(() => {
         setImportStatus('idle');
         setImportMessage('');
-        setImportedCount(0);
       }, 3000);
 
     } catch (error) {

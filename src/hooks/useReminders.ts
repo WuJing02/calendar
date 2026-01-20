@@ -37,11 +37,7 @@ export const useReminders = (events: CalendarEvent[]) => {
       body: `${formatEventTime(event)}${event.location ? ` @ ${event.location}` : ''}`,
       icon: '/calendar-icon.svg',
       tag: event.id,
-      requireInteraction: true,
-      actions: [
-        { action: 'view', title: '查看详情' },
-        { action: 'dismiss', title: '关闭' }
-      ]
+      requireInteraction: true
     });
 
     // 点击通知处理

@@ -16,7 +16,6 @@ interface CalendarHeaderProps {
 export const CalendarHeader: React.FC<CalendarHeaderProps> = ({
   currentDate,
   viewType,
-  onDateChange,
   onViewChange,
   onPrevious,
   onNext,

@@ -47,7 +47,7 @@ export const MonthView: React.FC<MonthViewProps> = ({
         </div>
         
         <div className="events-container">
-          {dayEvents.slice(0, 3).map((event, index) => (
+          {dayEvents.slice(0, 3).map((event) => (
             <div
               key={event.id}
               className="event-item"
